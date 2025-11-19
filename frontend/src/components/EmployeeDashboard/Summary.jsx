@@ -8,7 +8,7 @@ import {
   FaChartLine,
   FaTasks,
 } from "react-icons/fa";
-import { useAuth } from "../../../../server/context/authContext";
+import { useAuth } from "../../../../backend/context/authContext";
 
 const EmployeeSummary = () => {
   const { user } = useAuth();

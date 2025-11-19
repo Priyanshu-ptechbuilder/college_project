@@ -2,7 +2,7 @@ import { StrictMode } from 'react'
 import { createRoot } from 'react-dom/client'
 import './index.css'
 import App from './App.jsx'
-import AuthContextProvider from '../../server/context/authContext.jsx'
+import AuthContextProvider from '../../backend/context/authContext.js'
 
 createRoot(document.getElementById('root')).render(
     <StrictMode>

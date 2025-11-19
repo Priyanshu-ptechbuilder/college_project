@@ -1,5 +1,5 @@
 import React from 'react'
-import {useAuth} from '../../../server/context/authContext'
+import {useAuth} from '../../../backend/context/authContext'
 import {Navigate} from 'react-router-dom'
 
 const RoleBaseRoutes = ({children, requiredRole}) => {

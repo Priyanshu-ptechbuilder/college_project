@@ -1,7 +1,7 @@
 import React, { useState } from "react";
 import axios from "axios";
 import loginlogo from "../assets/loginlogo.png";
-import { useAuth } from "../../../server/context/authContext.jsx";
+import { useAuth } from "../../../backend/context/authContext.js";
 import { useNavigate } from "react-router-dom";
 
 const Login = () => {

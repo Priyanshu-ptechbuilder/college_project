@@ -2,7 +2,7 @@
 import React, { useState, useEffect, useMemo } from "react";
 import { Dialog } from "@headlessui/react";
 import axios from "axios";
-import { useAuth } from "../../../../server/context/authContext";
+import { useAuth } from "../../../../backend/context/authContext";
 import { FiSearch, FiX } from "react-icons/fi";
 
 const LeaveList = () => {

@@ -17,7 +17,7 @@ export default Navbar
 
 // Navbar.jsx
 import React, { useState } from "react";
-import { useAuth } from "../../../../server/context/authContext";
+import { useAuth } from "../../../../backend/context/authContext";
 
 const Navbar = () => {
   const { user, logout } = useAuth() ?? {};

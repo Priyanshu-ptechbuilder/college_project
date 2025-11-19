@@ -1,6 +1,6 @@
 import React, { useState, useRef } from "react";
 import Webcam from "react-webcam";
-import { useAuth } from "../../../../server/context/authContext"; 
+import { useAuth } from "../../../../backend/context/authContext"; 
 
 export default function MarkAttendance() {
   const { user } = useAuth(); 
